@@ -1,0 +1,51 @@
+{
+  "__version__": "1.0.6",
+  "general": {
+    "designResolution": {
+      "height": 1280,
+      "width": 720,
+      "fitHeight": false,
+      "fitWidth": true
+    }
+  },
+  "physics": {
+    "gravity": {
+      "y": -20
+    },
+    "defaultMaterial": "21a5391b-ea0f-4c0f-aeb0-aaaa37ff8f41",
+    "collisionGroups": [
+      {
+        "index": 1,
+        "name": "fruit"
+      },
+      {
+        "index": 2,
+        "name": "glass"
+      }
+    ],
+    "collisionMatrix": {
+      "0": 1,
+      "1": 6,
+      "2": 2
+    }
+  },
+  "custom_joint_texture_layouts": [],
+  "layer": [
+    {
+      "name": "18",
+      "value": 262144
+    },
+    {
+      "name": "19",
+      "value": 524288
+    },
+    {
+      "name": "fruit",
+      "value": 1
+    },
+    {
+      "name": "glass",
+      "value": 2
+    }
+  ]
+}
